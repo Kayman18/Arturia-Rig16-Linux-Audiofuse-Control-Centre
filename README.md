@@ -21,7 +21,7 @@ bash setup-usb-access.sh
 bash install-desktop.sh
 ```
 
-Open **AF16Rig Linux Control** from the applications menu. The first script installs a udev rule for the 16Rig MIDI/control USB device. The second installs the application for your user, including its boxed 16 RIG icon. You can then move or delete the downloaded folder. To update, close the app and run the installer from the new copy.
+Open **AF16Rig Linux Control** from the applications menu. The first script installs a udev rule for the 16Rig MIDI/control USB device. The second installs the application. You can then move or delete the downloaded folder. To update, close the app and run the installer from the new copy.
 
 You can also run it directly with `bash run.sh`, or explore the interface offline with `bash run.sh --demo`.
 
@@ -50,7 +50,7 @@ The app reads device state and channel names on connection, polls for changes, a
 
 Device discovery uses the model's USB identifiers rather than a particular owner's serial number or channel names. It is intended for compatible AudioFuse 16Rig units, although the hardware checks reported below were performed on the development unit; other firmware versions and Linux setups still need testing.
 
-## What we built
+## What was built
 
 Development began with native USB communication and monitor controls, then expanded through hardware readback and repeated device testing to input controls, stereo links, the Main and Cue mixers, aux sends, routing, meters, channel names and device presets. The interface was refined around the actual workflow: smooth faders and knobs, one control for a linked pair, PAD beside Mute and Solo, USB 1/2 on the Analog page, and dedicated Phones, Monitor and Main Master strips.
 
