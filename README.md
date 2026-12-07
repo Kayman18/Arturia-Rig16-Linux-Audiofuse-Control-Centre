@@ -27,6 +27,14 @@ You can also run it directly with `bash run.sh`, or explore the interface offlin
 
 ## Using the mixer
 
+### All 16 analog inputs in one view
+
+The Linux Main Mix view brings analog inputs 1–16 together instead of splitting them into separate 1–8 and 9–16 pages. That split is a presentation choice, not an eight-channel limit on hardware control: the app addresses the mixer channels individually and displays them together.
+
+Linked stereo pairs share a strip, so all 16 analog inputs occupy eight strips when paired. The USB 1/2 return stays on the same Analog page, followed by Phones, Monitor and Main Master. The layout fits the visible strips to the available window width; unlinking pairs adds individual channel strips. ADAT and the other USB returns remain on their own banks.
+
+### Controls
+
 - **Main Mix and Cue Mix** have separate faders, sends, pan, mute and solo. The Analog page includes the USB 1/2 return so you can adjust computer playback alongside the hardware inputs.
 - **Front and rear inputs** expose the controls available for the selected source. Linked pairs share a gain knob. The Phones, Monitor and Main Master strips sit together at the right.
 - **Routing** presents a patchbay. Select one of eight cable colours, then drag a cable between compatible jacks.
